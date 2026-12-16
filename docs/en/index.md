@@ -24,7 +24,7 @@ The answers are built with this division of work:
 A remote version (add it to Claude or ChatGPT by entering a URL) is in preparation.
 
 ::: info Testing in progress
-Downloads are at v3.ekiden.ai/cli/ and are for the testing team only (password). After the public release, the CLI will be published on npm.
+Downloads are at v3.ekiden.ai/mcp/ and are for the testing team only (password). After the public release, the CLI will be published on npm.
 :::
 
 ## MCP (Claude Desktop extension) {#mcp}

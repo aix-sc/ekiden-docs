@@ -24,7 +24,7 @@ EKIDEN.AI v3 は、Claude などの AI アシスタントやコマンドライ�
 リモート版（URL を入れるだけで Claude や ChatGPT に追加できる）は準備中です。
 
 ::: info いまはテスト中です
-ダウンロードは v3.ekiden.ai/cli/ にあり、関係者だけが使えます（パスワード）。一般公開の後は npm で配ります。
+ダウンロードは v3.ekiden.ai/mcp/ にあり、関係者だけが使えます（パスワード）。一般公開の後は npm で配ります。
 :::
 
 ## MCP（Claude Desktop の拡張機能） {#mcp}
