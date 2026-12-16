@@ -4,7 +4,8 @@ export default defineConfig({
   title: 'EKIDEN.AI Docs',
   description: 'EKIDEN.AI v3 — workout interpretation, MCP and CLI',
   cleanUrls: true,
-  appearance: 'dark',
+  // Light or dark follows the system, as on v3.ekiden.ai (the header has no toggle).
+  appearance: true,
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
