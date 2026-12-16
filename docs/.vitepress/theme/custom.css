@@ -28,3 +28,34 @@
 }
 .vp-doc h1, .vp-doc h2 { font-weight: 500; }
 .vp-doc div[class*='language-'], .custom-block, .VPButton { border-radius: 0 !important; }
+
+/* Header: the same as v3.ekiden.ai (packages/cli/site/index.html in aix-sc/ekiden-ai-v3). VitePress's own bar is hidden. */
+.VPNav { display: none !important; }
+:root { --vp-nav-height: 0px; }
+.ek-bar {
+  --ek-paper: #fefefe; --ek-ink: #1e1e1e; --ek-muted: #4d4d4d; --ek-rule: #d6d6d6; --ek-accent: #0000ee;
+  position: sticky; top: 0; z-index: 40;
+  border-bottom: 1px solid var(--ek-rule); background: var(--ek-paper); color: var(--ek-ink);
+  font-family: 'Inter Tight', 'Noto Sans JP', system-ui, sans-serif; font-size: 16px;
+}
+.dark .ek-bar { --ek-paper: #141414; --ek-ink: #f2f2f2; --ek-muted: #b0b0b0; --ek-rule: #333333; --ek-accent: #9ab0ff; }
+.ek-bar a { color: inherit; }
+.ek-mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+.ek-wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+@media (min-width: 720px) { .ek-wrap { padding: 0 32px; } }
+.ek-bar__in { display: flex; justify-content: space-between; align-items: center; min-height: 56px; gap: 12px; }
+.ek-brand { font-weight: 600; letter-spacing: .02em; text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; }
+.ek-brand__logo { display: block; width: 24px; height: 24px; }
+.ek-bar nav { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 20px; font-size: 14px; }
+.ek-bar nav a { text-decoration: none; color: var(--ek-muted); }
+.ek-bar nav a:hover { color: var(--ek-accent); }
+.ek-bar nav a[aria-current="page"] { color: var(--ek-ink); }
+.ek-lang { display: inline-flex; border: 1px solid var(--ek-rule); }
+.ek-lang button { font: inherit; font-size: 12px; padding: 2px 8px; background: none; border: 0; color: var(--ek-muted); cursor: pointer; }
+.ek-lang button[aria-pressed="true"] { background: var(--ek-ink); color: var(--ek-paper); }
+.ek-bar nav a.ek-nav__account { color: var(--ek-ink); border: 1px solid var(--ek-ink); padding: 2px 10px; }
+.ek-bar nav a.ek-nav__account:hover { color: var(--ek-accent); border-color: var(--ek-accent); }
+@media (max-width: 599px) {
+  .ek-bar nav { gap: 12px; flex-wrap: nowrap; }
+  .ek-bar nav .ek-nav__home, .ek-bar nav .ek-nav__docs, .ek-brand__text { display: none; }
+}
